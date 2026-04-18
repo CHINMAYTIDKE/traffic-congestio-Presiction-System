@@ -1,0 +1,18 @@
+# Python Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# User Uploads and Models
+# If you want to keep the initial dataset or pre-trained model in Git, you can comment these out
+uploads/
+models/
+
+# macOS files
+.DS_Store
