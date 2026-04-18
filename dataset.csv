@@ -1,0 +1,1001 @@
+hour_of_day,day_of_week,weather_condition,vehicle_count,average_speed,is_weekend,road_type,congestion_level
+5,3,Foggy,185,39,0,Suburb,Medium
+19,6,Clear,411,19,1,Highway,Severe
+8,2,Rainy,485,10,0,City Center,Severe
+7,1,Snowy,91,35,0,Highway,Medium
+10,1,Clear,222,26,0,Suburb,High
+11,0,Clear,126,58,0,Highway,Medium
+8,5,Snowy,252,5,1,Highway,Severe
+17,6,Snowy,490,12,1,Suburb,Severe
+19,6,Rainy,464,31,1,Highway,Severe
+23,4,Rainy,128,41,0,Highway,Medium
+23,6,Clear,66,49,1,Suburb,Low
+20,1,Rainy,39,40,0,City Center,Low
+2,4,Rainy,173,50,0,Highway,Medium
+5,6,Foggy,128,34,1,Suburb,Medium
+4,6,Snowy,180,35,1,City Center,High
+13,5,Foggy,55,52,1,City Center,Low
+2,3,Clear,185,69,0,Suburb,Medium
+12,4,Foggy,64,35,0,Highway,Low
+21,1,Foggy,63,27,0,Suburb,Medium
+15,6,Foggy,103,30,1,Suburb,Medium
+0,1,Snowy,30,27,0,Suburb,Low
+20,5,Rainy,93,61,1,City Center,Low
+23,3,Snowy,80,32,0,Suburb,Medium
+20,0,Snowy,155,47,0,Highway,Medium
+2,6,Clear,110,80,1,Highway,Low
+5,4,Foggy,130,36,0,Highway,Medium
+6,0,Snowy,121,73,0,Suburb,Low
+6,5,Rainy,179,44,1,Highway,Medium
+7,0,Foggy,152,71,0,Suburb,Medium
+13,3,Clear,177,50,0,Suburb,Medium
+8,3,Foggy,307,5,0,Highway,Severe
+4,6,Foggy,158,54,1,Suburb,Medium
+9,0,Clear,285,18,0,Highway,Severe
+8,0,Foggy,294,5,0,Suburb,Severe
+6,3,Clear,78,84,0,Highway,Low
+17,2,Snowy,456,23,0,Highway,Severe
+23,5,Foggy,178,25,1,Suburb,High
+11,3,Rainy,173,42,0,City Center,Medium
+3,3,Snowy,133,46,0,Suburb,Medium
+4,5,Clear,99,58,1,Suburb,Low
+18,5,Rainy,201,22,1,City Center,High
+6,0,Snowy,166,38,0,City Center,Medium
+7,1,Rainy,51,47,0,City Center,Low
+12,1,Foggy,65,55,0,City Center,Low
+10,4,Rainy,419,12,0,Highway,Severe
+4,4,Foggy,111,31,0,City Center,Medium
+17,0,Clear,474,20,0,Suburb,Severe
+4,0,Rainy,172,59,0,City Center,Medium
+18,5,Snowy,374,13,1,Highway,Severe
+21,3,Foggy,144,58,0,Highway,Medium
+3,5,Clear,117,41,1,Suburb,Medium
+9,5,Clear,325,31,1,Suburb,Severe
+7,1,Rainy,176,89,0,Suburb,Low
+2,6,Rainy,184,88,1,Suburb,Medium
+21,5,Rainy,119,78,1,Suburb,Low
+13,3,Rainy,143,61,0,Highway,Medium
+11,3,Clear,39,69,0,Highway,Low
+21,4,Foggy,77,35,0,Highway,Medium
+2,4,Clear,74,62,0,City Center,Low
+21,4,Foggy,106,26,0,Highway,Medium
+20,4,Snowy,70,29,0,Suburb,Medium
+19,3,Foggy,214,5,0,Highway,Severe
+1,4,Snowy,97,38,0,Suburb,Medium
+12,2,Rainy,155,43,0,Highway,Medium
+21,5,Snowy,54,68,1,City Center,Low
+7,6,Clear,190,52,1,Highway,Medium
+2,4,Snowy,111,42,0,City Center,Medium
+22,5,Rainy,160,56,1,Highway,Medium
+22,0,Snowy,120,46,0,Highway,Medium
+3,3,Clear,162,58,0,Suburb,Medium
+3,1,Clear,114,42,0,City Center,Medium
+19,0,Rainy,243,15,0,Suburb,Severe
+8,5,Snowy,278,21,1,City Center,Severe
+0,4,Rainy,139,63,0,City Center,Medium
+12,6,Rainy,163,68,1,Suburb,Medium
+11,0,Foggy,53,32,0,Suburb,Low
+22,5,Foggy,194,33,1,Suburb,High
+14,1,Clear,38,56,0,Highway,Low
+12,2,Snowy,34,67,0,Suburb,Low
+4,2,Rainy,142,45,0,City Center,Medium
+19,5,Snowy,256,6,1,City Center,Severe
+2,2,Foggy,196,44,0,Suburb,Medium
+19,0,Snowy,431,23,0,Suburb,Severe
+14,1,Foggy,156,42,0,Highway,Medium
+18,4,Clear,499,29,0,City Center,Severe
+22,2,Clear,140,65,0,Highway,Medium
+10,6,Clear,410,37,1,City Center,Severe
+16,5,Clear,43,47,1,City Center,Low
+5,3,Rainy,191,78,0,Suburb,Medium
+14,3,Rainy,186,88,0,Suburb,Medium
+12,0,Rainy,84,81,0,Suburb,Low
+0,3,Snowy,73,73,0,Suburb,Low
+15,6,Snowy,90,45,1,Highway,Low
+5,6,Clear,144,87,1,Suburb,Low
+15,1,Rainy,167,47,0,Suburb,Medium
+7,4,Snowy,101,45,0,Highway,Medium
+3,3,Snowy,77,60,0,City Center,Low
+19,3,Foggy,394,12,0,City Center,Severe
+17,3,Snowy,285,18,0,City Center,Severe
+16,1,Snowy,95,69,0,City Center,Low
+0,0,Snowy,48,58,0,Suburb,Low
+23,1,Clear,130,42,0,Highway,Medium
+4,5,Snowy,106,52,1,Highway,Medium
+19,5,Snowy,295,10,1,Highway,Severe
+22,4,Foggy,133,42,0,City Center,Medium
+20,3,Clear,83,58,0,Suburb,Low
+19,5,Rainy,378,13,1,City Center,Severe
+1,6,Rainy,190,68,1,City Center,Medium
+11,3,Clear,42,41,0,Highway,Low
+23,5,Clear,188,43,1,City Center,Medium
+14,3,Snowy,187,51,0,Suburb,Medium
+8,1,Rainy,214,29,0,Highway,High
+5,5,Foggy,66,57,1,Highway,Low
+2,2,Foggy,168,37,0,Highway,Medium
+17,6,Rainy,350,39,1,Highway,High
+22,5,Foggy,47,46,1,Highway,Low
+12,6,Rainy,143,75,1,Highway,Low
+14,0,Rainy,92,56,0,Highway,Low
+2,0,Snowy,137,31,0,City Center,Medium
+6,6,Rainy,199,64,1,City Center,Medium
+18,6,Clear,385,22,1,Highway,Severe
+11,3,Foggy,136,25,0,Suburb,High
+21,1,Clear,187,82,0,Suburb,Medium
+11,0,Clear,196,74,0,Highway,Medium
+17,0,Snowy,294,5,0,City Center,Severe
+4,3,Snowy,40,71,0,Highway,Low
+19,5,Snowy,317,24,1,Highway,Severe
+8,0,Clear,230,21,0,City Center,Severe
+1,5,Clear,89,80,1,Highway,Low
+11,6,Snowy,124,67,1,Highway,Low
+18,5,Clear,462,19,1,Highway,Severe
+2,3,Foggy,168,63,0,Suburb,Medium
+13,4,Rainy,129,82,0,Suburb,Low
+10,3,Snowy,456,15,0,Suburb,Severe
+16,1,Snowy,89,49,0,Highway,Low
+2,5,Rainy,130,61,1,Highway,Medium
+14,5,Rainy,187,48,1,Suburb,Medium
+21,2,Snowy,114,71,0,Highway,Low
+19,3,Foggy,316,9,0,City Center,Severe
+12,1,Clear,77,84,0,Highway,Low
+3,3,Clear,108,42,0,City Center,Medium
+9,0,Snowy,478,11,0,Suburb,Severe
+17,0,Foggy,309,16,0,Suburb,Severe
+11,3,Clear,183,90,0,Suburb,Medium
+9,5,Clear,308,19,1,Highway,Severe
+13,2,Rainy,119,64,0,City Center,Low
+16,0,Foggy,108,74,0,City Center,Low
+3,4,Snowy,163,40,0,Highway,Medium
+14,0,Foggy,123,36,0,Suburb,Medium
+16,2,Foggy,63,38,0,Highway,Low
+11,1,Rainy,81,42,0,Suburb,Low
+21,5,Clear,158,56,1,Suburb,Medium
+18,1,Clear,382,29,0,Suburb,Severe
+0,4,Rainy,34,48,0,Suburb,Low
+20,2,Rainy,103,82,0,Highway,Low
+20,5,Snowy,165,58,1,City Center,Medium
+1,1,Snowy,70,43,0,Highway,Low
+9,3,Snowy,484,18,0,Highway,Severe
+17,1,Snowy,296,5,0,Suburb,Severe
+11,3,Snowy,181,27,0,City Center,High
+8,2,Rainy,327,16,0,Highway,Severe
+4,2,Snowy,193,52,0,Highway,Medium
+23,0,Foggy,132,37,0,Highway,Medium
+3,0,Clear,190,77,0,City Center,Medium
+12,2,Rainy,87,45,0,City Center,Low
+8,0,Clear,233,30,0,Highway,High
+17,1,Clear,461,28,0,Suburb,Severe
+17,0,Snowy,443,21,0,Suburb,Severe
+10,6,Foggy,499,5,1,Highway,Severe
+5,1,Foggy,165,41,0,Highway,Medium
+3,0,Clear,148,50,0,City Center,Medium
+1,0,Clear,107,72,0,Highway,Low
+8,1,Snowy,451,5,0,Suburb,Severe
+20,4,Foggy,56,66,0,City Center,Low
+10,6,Foggy,357,5,1,Highway,Severe
+20,2,Snowy,125,51,0,Suburb,Medium
+15,6,Snowy,99,47,1,City Center,Medium
+9,0,Foggy,224,25,0,Suburb,High
+14,1,Snowy,199,48,0,City Center,Medium
+18,2,Rainy,427,20,0,Highway,Severe
+5,6,Clear,57,51,1,City Center,Low
+6,4,Foggy,70,52,0,Highway,Low
+3,3,Rainy,92,63,0,Suburb,Low
+6,1,Snowy,86,26,0,Highway,Medium
+23,1,Snowy,44,49,0,City Center,Low
+22,1,Snowy,38,71,0,Suburb,Low
+16,3,Clear,86,50,0,Highway,Low
+1,0,Foggy,59,34,0,Highway,Low
+21,3,Foggy,129,30,0,Suburb,Medium
+11,0,Rainy,121,70,0,Suburb,Low
+3,5,Snowy,162,40,1,City Center,Medium
+6,5,Rainy,82,68,1,Highway,Low
+16,3,Clear,118,77,0,City Center,Low
+3,5,Rainy,54,74,1,Suburb,Low
+2,5,Rainy,200,82,1,Suburb,Medium
+9,0,Clear,226,31,0,Suburb,High
+19,5,Foggy,488,14,1,City Center,Severe
+22,0,Rainy,87,58,0,Highway,Low
+14,6,Snowy,134,30,1,Suburb,Medium
+23,1,Foggy,181,68,0,Suburb,Medium
+5,0,Clear,191,42,0,Highway,Medium
+12,6,Rainy,139,65,1,City Center,Medium
+2,4,Clear,105,68,0,City Center,Low
+7,5,Rainy,147,74,1,Highway,Low
+1,0,Clear,186,60,0,City Center,Medium
+23,2,Rainy,50,40,0,Highway,Low
+12,3,Snowy,39,72,0,Suburb,Low
+3,5,Clear,162,60,1,City Center,Medium
+16,6,Snowy,99,54,1,City Center,Low
+14,5,Rainy,101,45,1,City Center,Medium
+2,2,Snowy,168,31,0,Suburb,High
+12,5,Rainy,78,40,1,City Center,Low
+2,6,Clear,192,49,1,City Center,Medium
+3,4,Clear,41,69,0,Highway,Low
+17,6,Clear,370,29,1,City Center,Severe
+22,1,Snowy,70,66,0,Highway,Low
+4,6,Clear,194,73,1,City Center,Medium
+17,3,Clear,454,38,0,Suburb,Severe
+18,6,Foggy,460,20,1,Suburb,Severe
+3,1,Clear,136,43,0,City Center,Medium
+7,0,Clear,105,86,0,City Center,Low
+10,3,Snowy,468,15,0,Highway,Severe
+23,3,Clear,97,54,0,City Center,Low
+14,3,Foggy,32,34,0,Suburb,Low
+20,4,Snowy,156,43,0,City Center,Medium
+8,4,Rainy,485,31,0,Suburb,Severe
+1,2,Foggy,144,29,0,Suburb,Medium
+15,6,Clear,100,44,1,Highway,Medium
+22,1,Clear,42,89,0,Highway,Low
+5,4,Clear,43,84,0,Suburb,Low
+14,1,Snowy,190,31,0,City Center,High
+16,4,Snowy,101,52,0,Suburb,Low
+10,0,Rainy,314,38,0,City Center,High
+16,5,Foggy,133,48,1,City Center,Medium
+12,5,Snowy,60,66,1,City Center,Low
+17,3,Foggy,241,7,0,Suburb,Severe
+1,5,Foggy,51,67,1,Suburb,Low
+16,0,Foggy,170,56,0,City Center,Medium
+2,2,Snowy,48,70,0,Highway,Low
+8,3,Snowy,364,9,0,City Center,Severe
+3,2,Snowy,89,29,0,Suburb,Medium
+11,2,Clear,37,54,0,Highway,Low
+22,5,Clear,125,69,1,Highway,Low
+3,4,Rainy,58,57,0,City Center,Low
+16,1,Clear,81,76,0,Suburb,Low
+22,0,Rainy,67,81,0,City Center,Low
+4,0,Rainy,153,67,0,Suburb,Medium
+12,1,Clear,191,42,0,Suburb,Medium
+1,1,Clear,136,40,0,Suburb,Medium
+21,1,Clear,93,71,0,Suburb,Low
+20,5,Snowy,178,45,1,City Center,Medium
+17,3,Foggy,457,12,0,Highway,Severe
+23,0,Snowy,175,59,0,Highway,Medium
+6,6,Foggy,165,58,1,Suburb,Medium
+3,0,Foggy,139,33,0,Suburb,Medium
+10,3,Clear,233,35,0,City Center,High
+3,0,Clear,97,66,0,City Center,Low
+10,3,Snowy,451,17,0,City Center,Severe
+22,4,Foggy,166,64,0,Suburb,Medium
+13,5,Clear,174,58,1,Highway,Medium
+19,3,Snowy,398,25,0,Suburb,Severe
+2,6,Rainy,30,45,1,Highway,Low
+11,5,Snowy,102,69,1,City Center,Low
+11,4,Rainy,87,81,0,City Center,Low
+20,5,Snowy,130,62,1,City Center,Medium
+6,3,Foggy,37,49,0,Suburb,Low
+6,3,Foggy,40,68,0,Highway,Low
+22,5,Foggy,56,68,1,Suburb,Low
+1,1,Snowy,68,35,0,City Center,Low
+7,3,Clear,44,50,0,Suburb,Low
+0,0,Rainy,91,45,0,Suburb,Low
+4,3,Foggy,139,33,0,City Center,Medium
+19,5,Clear,330,23,1,Highway,Severe
+20,5,Foggy,97,50,1,Suburb,Low
+1,6,Clear,62,60,1,Highway,Low
+2,0,Foggy,158,34,0,City Center,Medium
+13,1,Rainy,58,42,0,Suburb,Low
+2,3,Clear,113,89,0,City Center,Low
+21,0,Rainy,145,66,0,Suburb,Medium
+8,3,Clear,379,39,0,City Center,High
+22,4,Snowy,176,49,0,City Center,Medium
+18,6,Rainy,500,23,1,Suburb,Severe
+6,4,Clear,93,79,0,Suburb,Low
+20,4,Rainy,97,76,0,City Center,Low
+5,6,Clear,164,81,1,City Center,Medium
+11,6,Clear,92,61,1,Highway,Low
+14,5,Rainy,31,40,1,City Center,Low
+8,0,Snowy,284,5,0,Highway,Severe
+8,6,Clear,403,23,1,Suburb,Severe
+15,1,Clear,146,69,0,Suburb,Medium
+0,3,Clear,176,61,0,Suburb,Medium
+21,2,Snowy,62,49,0,City Center,Low
+3,5,Foggy,138,38,1,Suburb,Medium
+0,2,Snowy,185,39,0,Highway,Medium
+22,0,Rainy,138,48,0,City Center,Medium
+9,2,Rainy,411,28,0,Highway,Severe
+12,5,Clear,167,62,1,City Center,Medium
+18,6,Snowy,489,18,1,Highway,Severe
+21,3,Snowy,177,53,0,City Center,Medium
+15,3,Snowy,136,48,0,City Center,Medium
+23,0,Rainy,132,76,0,Suburb,Low
+18,3,Rainy,412,11,0,Highway,Severe
+1,6,Foggy,127,37,1,Suburb,Medium
+18,3,Foggy,388,19,0,Highway,Severe
+23,3,Clear,120,85,0,Highway,Low
+9,1,Clear,331,13,0,Suburb,Severe
+21,1,Clear,174,73,0,City Center,Medium
+21,2,Rainy,151,59,0,Suburb,Medium
+2,4,Clear,35,53,0,Highway,Low
+6,6,Foggy,166,69,1,City Center,Medium
+4,3,Rainy,74,60,0,Suburb,Low
+7,1,Clear,83,69,0,Highway,Low
+17,5,Rainy,390,37,1,City Center,Severe
+22,6,Rainy,109,49,1,City Center,Medium
+8,4,Rainy,373,12,0,Suburb,Severe
+6,2,Snowy,33,28,0,Highway,Low
+4,3,Rainy,135,89,0,City Center,Low
+23,2,Clear,108,52,0,City Center,Medium
+19,5,Rainy,311,28,1,Suburb,Severe
+23,6,Clear,56,50,1,Highway,Low
+21,0,Clear,103,45,0,Highway,Medium
+9,3,Foggy,261,5,0,City Center,Severe
+5,5,Rainy,197,88,1,City Center,Medium
+17,5,Rainy,498,22,1,City Center,Severe
+5,4,Rainy,73,85,0,City Center,Low
+9,2,Rainy,291,13,0,City Center,Severe
+3,0,Clear,41,50,0,City Center,Low
+0,0,Foggy,179,56,0,City Center,Medium
+5,3,Snowy,35,64,0,City Center,Low
+23,2,Foggy,133,59,0,City Center,Medium
+1,5,Snowy,175,55,1,City Center,Medium
+12,4,Foggy,36,57,0,City Center,Low
+10,1,Foggy,408,15,0,City Center,Severe
+19,0,Rainy,499,10,0,City Center,Severe
+0,0,Rainy,160,79,0,City Center,Medium
+19,6,Rainy,318,32,1,City Center,High
+13,4,Clear,161,62,0,City Center,Medium
+6,5,Foggy,68,46,1,City Center,Low
+1,3,Snowy,52,25,0,Highway,Medium
+8,3,Snowy,292,23,0,Suburb,Severe
+5,0,Clear,116,81,0,Suburb,Low
+6,4,Rainy,197,64,0,City Center,Medium
+1,5,Foggy,123,52,1,Suburb,Medium
+2,0,Clear,108,78,0,Highway,Low
+18,1,Foggy,237,8,0,Highway,Severe
+23,6,Clear,166,76,1,Highway,Medium
+2,6,Clear,86,61,1,Suburb,Low
+8,4,Rainy,480,39,0,Highway,Severe
+20,5,Foggy,182,47,1,Highway,Medium
+11,5,Rainy,157,62,1,Suburb,Medium
+20,2,Clear,194,64,0,Suburb,Medium
+7,1,Snowy,127,63,0,Suburb,Low
+23,4,Foggy,169,63,0,Highway,Medium
+20,3,Rainy,167,40,0,Highway,Medium
+7,3,Clear,154,60,0,Suburb,Medium
+23,6,Rainy,90,60,1,Highway,Low
+16,3,Snowy,94,64,0,Highway,Low
+1,0,Rainy,150,71,0,Suburb,Medium
+3,5,Snowy,68,38,1,City Center,Low
+17,5,Foggy,271,21,1,Suburb,Severe
+18,6,Foggy,233,5,1,Highway,Severe
+21,2,Snowy,55,35,0,Highway,Low
+11,1,Clear,128,53,0,Suburb,Medium
+2,4,Clear,64,41,0,Highway,Low
+15,3,Clear,194,58,0,City Center,Medium
+12,5,Rainy,83,88,1,Suburb,Low
+16,6,Clear,190,82,1,Highway,Medium
+14,0,Clear,58,46,0,Suburb,Low
+18,1,Rainy,217,25,0,City Center,High
+5,6,Rainy,170,66,1,Suburb,Medium
+10,4,Snowy,246,8,0,City Center,Severe
+23,6,Snowy,46,70,1,Highway,Low
+7,2,Snowy,108,44,0,Suburb,Medium
+23,5,Clear,129,69,1,City Center,Low
+2,4,Snowy,118,43,0,City Center,Medium
+0,0,Foggy,195,43,0,Highway,Medium
+16,2,Clear,87,43,0,Suburb,Low
+0,3,Foggy,88,33,0,Highway,Medium
+10,5,Foggy,419,24,1,City Center,Severe
+2,4,Clear,159,51,0,Suburb,Medium
+15,1,Rainy,194,82,0,Highway,Medium
+15,3,Snowy,138,58,0,Suburb,Medium
+16,6,Clear,173,70,1,Suburb,Medium
+19,1,Clear,207,13,0,Suburb,Severe
+16,3,Snowy,140,63,0,Suburb,Medium
+10,4,Foggy,357,18,0,City Center,Severe
+12,0,Snowy,147,50,0,Highway,Medium
+4,1,Clear,200,44,0,Highway,Medium
+7,0,Foggy,64,55,0,Suburb,Low
+22,2,Snowy,80,27,0,Highway,Medium
+21,3,Clear,69,71,0,City Center,Low
+9,0,Snowy,262,22,0,Suburb,Severe
+6,6,Clear,148,40,1,City Center,Medium
+18,5,Foggy,312,11,1,Suburb,Severe
+0,4,Snowy,101,60,0,Highway,Low
+5,3,Snowy,167,25,0,Suburb,High
+13,5,Clear,84,72,1,Highway,Low
+10,0,Snowy,404,16,0,Highway,Severe
+11,3,Clear,131,52,0,Highway,Medium
+3,3,Clear,106,62,0,Highway,Low
+7,3,Foggy,91,51,0,City Center,Low
+23,1,Clear,39,74,0,Highway,Low
+21,1,Clear,121,79,0,City Center,Low
+0,3,Rainy,159,59,0,City Center,Medium
+14,5,Foggy,102,53,1,Suburb,Low
+12,3,Clear,44,81,0,Suburb,Low
+1,1,Clear,137,90,0,Highway,Low
+2,0,Foggy,52,58,0,Highway,Low
+15,4,Foggy,32,61,0,Highway,Low
+22,0,Rainy,131,78,0,Highway,Low
+5,5,Clear,158,52,1,Suburb,Medium
+17,6,Foggy,217,22,1,Suburb,High
+22,0,Foggy,163,38,0,Highway,Medium
+21,5,Foggy,124,70,1,City Center,Low
+18,4,Snowy,468,5,0,Highway,Severe
+2,6,Rainy,127,57,1,City Center,Medium
+3,1,Snowy,99,53,0,Highway,Low
+21,5,Clear,58,51,1,Suburb,Low
+14,2,Foggy,41,71,0,Suburb,Low
+23,3,Clear,173,40,0,City Center,Medium
+1,6,Clear,86,90,1,Highway,Low
+19,4,Foggy,375,5,0,Highway,Severe
+22,6,Foggy,104,36,1,Highway,Medium
+5,0,Clear,104,85,0,City Center,Low
+13,2,Clear,39,40,0,Highway,Low
+5,5,Snowy,74,56,1,Highway,Low
+17,5,Foggy,335,5,1,Suburb,Severe
+21,0,Rainy,42,41,0,Highway,Low
+1,2,Rainy,61,72,0,City Center,Low
+7,6,Clear,97,51,1,Suburb,Low
+6,3,Foggy,63,33,0,Highway,Low
+23,3,Foggy,30,70,0,City Center,Low
+16,5,Foggy,58,63,1,City Center,Low
+15,5,Snowy,97,75,1,Suburb,Low
+8,0,Rainy,298,11,0,Suburb,Severe
+4,3,Rainy,75,41,0,Suburb,Low
+5,6,Snowy,99,68,1,City Center,Low
+3,1,Foggy,55,38,0,Highway,Low
+0,4,Snowy,148,36,0,Highway,Medium
+15,1,Snowy,151,66,0,City Center,Medium
+21,0,Rainy,185,56,0,Highway,Medium
+15,6,Foggy,45,53,1,Highway,Low
+14,1,Foggy,99,50,0,Suburb,Low
+10,2,Clear,301,26,0,City Center,Severe
+17,6,Snowy,410,21,1,Suburb,Severe
+12,3,Clear,40,62,0,Suburb,Low
+4,4,Snowy,87,30,0,Highway,Medium
+18,3,Clear,489,13,0,Highway,Severe
+4,0,Foggy,121,32,0,City Center,Medium
+12,3,Snowy,135,32,0,Suburb,Medium
+21,0,Foggy,76,65,0,Highway,Low
+4,2,Rainy,161,84,0,City Center,Low
+9,1,Snowy,394,20,0,Suburb,Severe
+1,3,Rainy,190,51,0,Highway,Medium
+22,3,Foggy,170,67,0,Suburb,Medium
+19,5,Clear,391,18,1,City Center,Severe
+22,1,Snowy,89,69,0,Highway,Low
+6,6,Snowy,67,70,1,City Center,Low
+19,6,Snowy,285,5,1,City Center,Severe
+6,3,Snowy,142,29,0,Highway,Medium
+0,1,Foggy,89,31,0,Highway,Medium
+2,4,Clear,130,42,0,Highway,Medium
+13,1,Snowy,98,27,0,Highway,Medium
+15,3,Foggy,51,69,0,Highway,Low
+23,0,Foggy,66,50,0,Highway,Low
+4,4,Snowy,75,63,0,City Center,Low
+22,4,Rainy,69,49,0,Suburb,Low
+15,3,Rainy,149,79,0,Highway,Low
+20,4,Snowy,62,55,0,Highway,Low
+13,0,Foggy,169,34,0,Highway,Medium
+16,1,Rainy,153,67,0,Suburb,Medium
+4,3,Rainy,190,90,0,Highway,Medium
+6,4,Rainy,138,53,0,City Center,Medium
+17,0,Rainy,341,23,0,City Center,Severe
+5,0,Clear,72,70,0,City Center,Low
+22,0,Foggy,83,32,0,Suburb,Medium
+17,6,Snowy,201,7,1,City Center,Severe
+12,1,Rainy,194,62,0,Highway,Medium
+18,2,Foggy,315,5,0,Suburb,Severe
+16,4,Snowy,72,36,0,City Center,Low
+18,5,Snowy,240,5,1,Highway,Severe
+9,1,Foggy,470,8,0,Highway,Severe
+12,3,Snowy,98,50,0,Highway,Low
+13,1,Rainy,95,40,0,City Center,Medium
+13,0,Clear,31,49,0,Highway,Low
+1,3,Snowy,81,74,0,Suburb,Low
+19,2,Clear,203,16,0,City Center,Severe
+20,0,Snowy,111,51,0,City Center,Medium
+12,3,Rainy,172,50,0,Suburb,Medium
+21,1,Rainy,164,53,0,Suburb,Medium
+17,5,Rainy,295,29,1,Suburb,High
+11,5,Snowy,119,52,1,City Center,Medium
+16,3,Clear,134,77,0,Suburb,Low
+22,5,Clear,68,59,1,Suburb,Low
+6,5,Foggy,179,49,1,Suburb,Medium
+3,4,Foggy,82,54,0,City Center,Low
+11,5,Rainy,77,90,1,City Center,Low
+15,3,Snowy,173,31,0,Suburb,High
+1,2,Foggy,57,73,0,City Center,Low
+21,1,Snowy,155,55,0,City Center,Medium
+13,3,Snowy,64,57,0,Suburb,Low
+14,4,Foggy,60,62,0,Highway,Low
+11,0,Foggy,56,69,0,Suburb,Low
+22,2,Rainy,151,47,0,City Center,Medium
+19,0,Rainy,398,16,0,Highway,Severe
+22,2,Foggy,86,62,0,City Center,Low
+10,5,Foggy,436,25,1,City Center,Severe
+4,6,Snowy,184,46,1,Highway,Medium
+16,2,Rainy,45,69,0,Suburb,Low
+0,3,Clear,90,54,0,City Center,Low
+11,1,Snowy,51,33,0,City Center,Low
+2,4,Clear,76,50,0,Suburb,Low
+18,0,Foggy,284,8,0,Suburb,Severe
+14,0,Clear,165,85,0,City Center,Low
+21,0,Clear,84,64,0,Highway,Low
+19,1,Foggy,292,21,0,Suburb,Severe
+7,3,Clear,184,49,0,City Center,Medium
+1,1,Rainy,162,47,0,Highway,Medium
+3,6,Clear,194,42,1,City Center,Medium
+19,2,Rainy,421,18,0,City Center,Severe
+23,4,Clear,137,59,0,Suburb,Medium
+0,3,Clear,126,46,0,Highway,Medium
+18,4,Foggy,482,16,0,Suburb,Severe
+8,4,Snowy,375,20,0,City Center,Severe
+23,6,Snowy,118,71,1,Highway,Low
+6,0,Rainy,91,80,0,Suburb,Low
+13,4,Rainy,158,71,0,Suburb,Medium
+20,4,Foggy,129,50,0,Highway,Medium
+2,0,Foggy,82,51,0,Highway,Low
+11,6,Snowy,133,59,1,City Center,Medium
+17,3,Clear,362,27,0,Highway,Severe
+4,4,Snowy,129,38,0,Highway,Medium
+4,5,Rainy,176,50,1,City Center,Medium
+22,3,Snowy,31,29,0,Suburb,Low
+16,3,Snowy,112,66,0,City Center,Low
+5,5,Snowy,101,60,1,Highway,Low
+2,2,Snowy,195,35,0,Suburb,High
+23,0,Foggy,192,33,0,Suburb,High
+8,1,Snowy,264,17,0,Highway,Severe
+8,6,Snowy,405,9,1,Highway,Severe
+8,4,Rainy,453,12,0,City Center,Severe
+23,4,Foggy,131,54,0,Suburb,Medium
+1,3,Snowy,155,64,0,City Center,Medium
+11,1,Clear,42,58,0,Suburb,Low
+15,6,Foggy,51,67,1,Suburb,Low
+14,5,Foggy,110,34,1,City Center,Medium
+6,6,Foggy,138,46,1,Highway,Medium
+18,6,Clear,282,24,1,City Center,Severe
+4,6,Foggy,175,72,1,Suburb,Medium
+18,5,Rainy,266,28,1,Suburb,High
+19,2,Rainy,450,11,0,Suburb,Severe
+0,1,Snowy,194,73,0,Highway,Medium
+11,4,Clear,130,87,0,Highway,Low
+13,0,Snowy,192,65,0,Highway,Medium
+2,1,Rainy,94,51,0,Suburb,Low
+15,1,Foggy,167,65,0,Suburb,Medium
+5,2,Rainy,82,74,0,Highway,Low
+9,5,Clear,322,36,1,City Center,High
+23,1,Clear,46,90,0,Highway,Low
+23,6,Clear,163,83,1,City Center,Low
+0,1,Clear,128,53,0,Highway,Medium
+1,2,Rainy,134,57,0,Suburb,Medium
+4,3,Clear,121,86,0,City Center,Low
+21,0,Snowy,95,75,0,Suburb,Low
+17,1,Clear,218,21,0,Highway,High
+13,6,Rainy,42,53,1,City Center,Low
+2,1,Rainy,91,52,0,Suburb,Low
+4,4,Rainy,125,65,0,City Center,Low
+17,2,Rainy,302,20,0,Suburb,Severe
+18,5,Foggy,336,14,1,Suburb,Severe
+21,2,Snowy,182,25,0,Suburb,High
+9,4,Snowy,265,5,0,Highway,Severe
+7,1,Foggy,57,74,0,Suburb,Low
+18,2,Clear,310,25,0,Highway,Severe
+2,4,Snowy,94,46,0,Highway,Medium
+12,2,Rainy,93,81,0,City Center,Low
+23,2,Clear,109,87,0,City Center,Low
+14,2,Clear,168,44,0,Highway,Medium
+5,0,Rainy,110,81,0,Suburb,Low
+13,3,Snowy,89,27,0,City Center,Medium
+11,4,Rainy,133,44,0,Highway,Medium
+20,0,Foggy,200,63,0,Suburb,Medium
+9,0,Rainy,397,12,0,Highway,Severe
+11,3,Clear,51,45,0,Highway,Low
+11,2,Clear,89,85,0,Highway,Low
+7,4,Foggy,63,26,0,City Center,Medium
+4,4,Clear,83,43,0,Suburb,Low
+18,2,Snowy,323,5,0,Highway,Severe
+15,3,Foggy,93,38,0,Highway,Medium
+13,2,Foggy,124,42,0,Highway,Medium
+1,6,Clear,172,47,1,Suburb,Medium
+20,1,Rainy,102,74,0,Suburb,Low
+18,1,Foggy,374,8,0,Suburb,Severe
+20,4,Clear,97,53,0,Highway,Low
+3,6,Foggy,49,32,1,Suburb,Low
+19,6,Rainy,274,35,1,Suburb,High
+12,6,Foggy,144,48,1,City Center,Medium
+13,2,Foggy,47,68,0,Highway,Low
+17,5,Snowy,281,5,1,Highway,Severe
+21,3,Clear,194,41,0,Suburb,Medium
+12,2,Snowy,121,69,0,Highway,Low
+2,2,Snowy,73,75,0,City Center,Low
+1,4,Foggy,104,50,0,Highway,Medium
+3,6,Foggy,134,55,1,Highway,Medium
+22,6,Foggy,144,70,1,Highway,Medium
+16,3,Foggy,126,54,0,Suburb,Medium
+14,5,Foggy,149,45,1,Highway,Medium
+11,6,Snowy,175,61,1,Highway,Medium
+17,0,Clear,228,10,0,Suburb,Severe
+13,2,Clear,114,77,0,City Center,Low
+20,3,Snowy,166,34,0,City Center,Medium
+5,4,Rainy,191,65,0,Highway,Medium
+1,2,Clear,54,71,0,Highway,Low
+2,0,Foggy,191,29,0,City Center,High
+17,2,Rainy,366,33,0,City Center,Severe
+3,0,Rainy,169,55,0,Highway,Medium
+4,0,Rainy,50,44,0,Suburb,Low
+19,3,Rainy,222,30,0,Highway,High
+6,4,Rainy,80,55,0,City Center,Low
+9,4,Clear,364,27,0,Highway,Severe
+4,4,Snowy,134,37,0,Highway,Medium
+18,5,Clear,364,30,1,City Center,Severe
+4,4,Snowy,39,48,0,City Center,Low
+23,3,Foggy,111,53,0,Suburb,Medium
+4,6,Clear,140,82,1,Suburb,Low
+1,3,Foggy,45,64,0,Suburb,Low
+11,6,Snowy,44,73,1,Highway,Low
+16,1,Snowy,113,45,0,Suburb,Medium
+8,4,Snowy,226,6,0,Highway,Severe
+21,3,Clear,91,81,0,Highway,Low
+5,1,Clear,144,66,0,Highway,Medium
+12,5,Foggy,167,45,1,Highway,Medium
+7,6,Foggy,93,42,1,City Center,Medium
+19,3,Snowy,305,25,0,Suburb,Severe
+5,2,Foggy,178,50,0,Highway,Medium
+0,1,Snowy,84,29,0,Highway,Medium
+15,6,Rainy,139,85,1,City Center,Low
+1,2,Foggy,151,33,0,Highway,Medium
+18,3,Clear,340,35,0,Suburb,High
+17,3,Foggy,448,10,0,Highway,Severe
+17,6,Foggy,289,15,1,City Center,Severe
+21,2,Rainy,196,64,0,Suburb,Medium
+20,0,Foggy,158,34,0,Suburb,Medium
+6,4,Foggy,147,64,0,Suburb,Medium
+10,0,Foggy,423,5,0,Suburb,Severe
+15,3,Rainy,62,89,0,Highway,Low
+17,2,Clear,407,39,0,Suburb,Severe
+16,0,Foggy,56,64,0,City Center,Low
+18,5,Rainy,318,21,1,Highway,Severe
+20,6,Rainy,111,80,1,Highway,Low
+0,4,Clear,169,80,0,Highway,Medium
+4,2,Clear,63,42,0,City Center,Low
+23,2,Clear,148,89,0,Highway,Low
+3,1,Rainy,84,82,0,Suburb,Low
+13,4,Snowy,92,51,0,Suburb,Low
+18,2,Clear,487,15,0,Highway,Severe
+16,5,Snowy,51,28,1,City Center,Low
+5,6,Foggy,160,58,1,City Center,Medium
+21,0,Clear,107,55,0,City Center,Low
+20,2,Clear,191,83,0,City Center,Medium
+4,3,Snowy,102,74,0,Suburb,Low
+8,4,Snowy,433,5,0,Highway,Severe
+4,1,Rainy,103,89,0,Highway,Low
+21,0,Foggy,56,38,0,Suburb,Low
+12,0,Clear,158,73,0,Highway,Medium
+15,1,Clear,54,63,0,City Center,Low
+10,6,Rainy,270,27,1,Highway,High
+18,1,Clear,332,19,0,City Center,Severe
+15,4,Rainy,127,80,0,City Center,Low
+14,5,Snowy,155,31,1,Highway,Medium
+15,2,Snowy,70,26,0,City Center,Medium
+4,6,Clear,100,71,1,Highway,Low
+3,5,Snowy,91,64,1,City Center,Low
+3,2,Clear,30,73,0,Suburb,Low
+12,4,Rainy,93,67,0,Suburb,Low
+15,4,Clear,116,89,0,City Center,Low
+15,3,Foggy,72,51,0,Suburb,Low
+20,5,Rainy,182,66,1,Highway,Medium
+13,0,Clear,138,74,0,Highway,Low
+11,4,Clear,75,56,0,City Center,Low
+12,0,Rainy,107,67,0,Suburb,Low
+6,6,Foggy,115,25,1,Highway,Medium
+9,4,Snowy,486,20,0,Highway,Severe
+14,6,Rainy,185,77,1,Highway,Medium
+3,1,Foggy,47,67,0,Highway,Low
+13,6,Clear,177,68,1,Suburb,Medium
+22,4,Foggy,126,66,0,City Center,Low
+11,1,Rainy,170,64,0,City Center,Medium
+0,2,Clear,41,45,0,Suburb,Low
+6,4,Clear,153,49,0,City Center,Medium
+6,3,Foggy,75,62,0,City Center,Low
+7,5,Snowy,134,27,1,Suburb,Medium
+7,5,Foggy,70,73,1,Suburb,Low
+18,4,Clear,427,17,0,Suburb,Severe
+3,6,Foggy,116,70,1,Suburb,Low
+20,5,Snowy,72,49,1,Highway,Low
+11,0,Foggy,40,31,0,Suburb,Low
+1,5,Clear,128,41,1,Suburb,Medium
+3,6,Snowy,196,28,1,City Center,High
+9,1,Snowy,305,6,0,Suburb,Severe
+16,2,Clear,109,47,0,Suburb,Medium
+3,3,Foggy,52,60,0,Highway,Low
+1,0,Snowy,162,25,0,Highway,High
+11,4,Snowy,41,46,0,Suburb,Low
+9,1,Rainy,321,36,0,Highway,High
+21,6,Snowy,38,69,1,Suburb,Low
+20,2,Clear,150,54,0,Highway,Medium
+18,1,Foggy,466,17,0,City Center,Severe
+20,4,Clear,74,47,0,Highway,Low
+12,4,Clear,50,61,0,Highway,Low
+20,6,Snowy,194,43,1,Highway,Medium
+10,0,Clear,394,25,0,Suburb,Severe
+22,4,Rainy,170,54,0,Suburb,Medium
+6,2,Snowy,135,67,0,City Center,Low
+4,4,Rainy,151,59,0,City Center,Medium
+13,6,Rainy,52,49,1,Highway,Low
+8,1,Foggy,427,5,0,Suburb,Severe
+15,0,Snowy,105,44,0,City Center,Medium
+2,5,Snowy,144,73,1,City Center,Low
+19,1,Snowy,346,18,0,Highway,Severe
+19,5,Snowy,262,14,1,City Center,Severe
+22,5,Snowy,192,66,1,City Center,Medium
+8,0,Foggy,219,25,0,Suburb,High
+0,6,Rainy,167,84,1,Suburb,Low
+15,1,Snowy,107,70,0,Highway,Low
+4,6,Rainy,170,56,1,City Center,Medium
+9,5,Clear,304,35,1,Highway,High
+18,2,Foggy,234,22,0,Suburb,Severe
+23,6,Foggy,111,54,1,City Center,Medium
+14,6,Foggy,41,40,1,Highway,Low
+8,5,Rainy,236,22,1,Highway,Severe
+23,5,Rainy,157,46,1,City Center,Medium
+12,2,Rainy,39,44,0,Highway,Low
+22,6,Foggy,107,62,1,Suburb,Low
+6,3,Clear,83,48,0,Suburb,Low
+4,2,Clear,155,72,0,Suburb,Medium
+8,2,Snowy,277,25,0,City Center,Severe
+5,3,Foggy,161,61,0,Suburb,Medium
+15,1,Rainy,123,49,0,Suburb,Medium
+23,2,Snowy,93,52,0,Highway,Low
+11,6,Foggy,111,48,1,City Center,Medium
+2,3,Foggy,173,33,0,City Center,High
+13,1,Foggy,197,34,0,Highway,High
+20,4,Clear,42,44,0,Highway,Low
+19,6,Clear,236,36,1,City Center,High
+10,4,Rainy,380,23,0,Highway,Severe
+13,4,Clear,118,52,0,City Center,Medium
+7,0,Clear,134,46,0,Suburb,Medium
+0,3,Foggy,172,61,0,City Center,Medium
+22,1,Snowy,93,74,0,City Center,Low
+9,6,Rainy,263,35,1,Highway,High
+13,6,Clear,191,40,1,Highway,Medium
+10,1,Foggy,382,5,0,Highway,Severe
+23,6,Foggy,31,66,1,Highway,Low
+18,1,Snowy,381,21,0,Suburb,Severe
+18,0,Rainy,240,32,0,Highway,High
+11,1,Foggy,94,51,0,Suburb,Low
+11,1,Snowy,139,52,0,Highway,Medium
+0,0,Clear,119,90,0,Highway,Low
+22,5,Rainy,166,84,1,Suburb,Low
+17,1,Snowy,267,21,0,Suburb,Severe
+1,6,Snowy,106,45,1,City Center,Medium
+19,0,Snowy,261,5,0,City Center,Severe
+15,1,Rainy,132,86,0,Suburb,Low
+2,6,Snowy,74,33,1,Highway,Medium
+23,3,Foggy,115,60,0,Suburb,Low
+0,4,Rainy,149,81,0,City Center,Low
+4,1,Rainy,181,77,0,City Center,Medium
+5,6,Rainy,117,80,1,City Center,Low
+21,5,Foggy,200,67,1,Highway,Medium
+1,1,Rainy,121,86,0,Highway,Low
+2,3,Rainy,151,42,0,Suburb,Medium
+10,4,Snowy,235,5,0,Highway,Severe
+2,0,Foggy,94,28,0,Highway,Medium
+7,1,Rainy,186,54,0,Suburb,Medium
+10,5,Snowy,301,5,1,Highway,Severe
+19,5,Clear,429,18,1,City Center,Severe
+8,6,Snowy,218,5,1,Highway,Severe
+3,0,Rainy,114,85,0,Highway,Low
+23,5,Foggy,62,65,1,Suburb,Low
+15,0,Foggy,46,51,0,Suburb,Low
+6,6,Snowy,67,31,1,Suburb,Medium
+1,0,Foggy,163,62,0,City Center,Medium
+14,1,Rainy,89,90,0,City Center,Low
+12,5,Clear,165,50,1,Highway,Medium
+15,1,Clear,110,62,0,City Center,Low
+0,1,Foggy,163,66,0,City Center,Medium
+21,3,Rainy,78,40,0,Highway,Low
+18,0,Clear,427,10,0,Suburb,Severe
+2,1,Snowy,161,32,0,City Center,Medium
+4,2,Clear,162,56,0,Suburb,Medium
+10,6,Snowy,416,25,1,Highway,Severe
+8,6,Clear,242,31,1,Suburb,High
+18,4,Clear,310,36,0,City Center,High
+13,0,Rainy,148,43,0,Highway,Medium
+16,4,Snowy,80,67,0,Suburb,Low
+3,3,Rainy,33,81,0,City Center,Low
+0,4,Snowy,30,51,0,City Center,Low
+1,1,Clear,73,46,0,Suburb,Low
+22,2,Rainy,171,45,0,City Center,Medium
+9,4,Foggy,263,5,0,City Center,Severe
+10,5,Snowy,457,14,1,Highway,Severe
+1,5,Foggy,55,47,1,City Center,Low
+10,1,Foggy,243,5,0,Highway,Severe
+5,4,Clear,59,72,0,Highway,Low
+2,1,Foggy,41,68,0,City Center,Low
+20,0,Rainy,187,42,0,Highway,Medium
+8,1,Foggy,440,5,0,City Center,Severe
+0,5,Snowy,147,47,1,Highway,Medium
+20,4,Foggy,159,39,0,City Center,Medium
+10,2,Foggy,441,5,0,Highway,Severe
+6,5,Snowy,154,49,1,City Center,Medium
+14,2,Clear,195,63,0,Suburb,Medium
+21,0,Clear,136,52,0,Suburb,Medium
+9,5,Rainy,285,20,1,Suburb,Severe
+1,0,Snowy,62,25,0,Highway,Medium
+19,3,Rainy,269,10,0,Highway,Severe
+18,2,Clear,258,28,0,Highway,High
+8,1,Snowy,334,5,0,Suburb,Severe
+0,6,Clear,73,54,1,Highway,Low
+9,1,Foggy,340,5,0,Suburb,Severe
+1,4,Foggy,97,47,0,Highway,Medium
+8,5,Foggy,355,22,1,Highway,Severe
+12,2,Foggy,105,44,0,Highway,Medium
+11,2,Rainy,88,78,0,Highway,Low
+17,2,Snowy,340,5,0,City Center,Severe
+6,3,Rainy,52,59,0,City Center,Low
+5,2,Foggy,64,40,0,Suburb,Low
+0,2,Clear,114,75,0,City Center,Low
+20,0,Foggy,177,30,0,Suburb,High
+13,6,Foggy,55,39,1,Suburb,Low
+10,6,Foggy,319,18,1,City Center,Severe
+13,5,Clear,32,80,1,Suburb,Low
+8,1,Foggy,214,16,0,Suburb,Severe
+4,6,Snowy,78,52,1,Highway,Low
+19,2,Snowy,256,14,0,Suburb,Severe
+11,0,Clear,32,43,0,City Center,Low
+9,6,Foggy,415,5,1,Highway,Severe
+14,6,Clear,149,41,1,Highway,Medium
+7,2,Foggy,147,27,0,City Center,High
+6,0,Clear,168,55,0,Highway,Medium
+6,3,Clear,95,59,0,Highway,Low
+23,5,Clear,137,80,1,Suburb,Low
+6,6,Foggy,160,58,1,Highway,Medium
+16,2,Rainy,35,61,0,Highway,Low
+22,3,Rainy,100,83,0,Suburb,Low
+8,0,Foggy,234,24,0,City Center,High
+7,1,Snowy,167,32,0,Highway,High
+7,4,Snowy,104,71,0,Highway,Low
+6,4,Rainy,41,58,0,City Center,Low
+13,5,Clear,123,80,1,City Center,Low
+21,3,Foggy,179,59,0,City Center,Medium
+10,4,Foggy,235,5,0,Suburb,Severe
+20,3,Rainy,64,63,0,Suburb,Low
+18,0,Foggy,279,10,0,City Center,Severe
+3,0,Foggy,140,64,0,City Center,Medium
+4,0,Clear,133,67,0,Suburb,Low
+7,1,Clear,100,56,0,Suburb,Low
+6,1,Rainy,41,74,0,Suburb,Low
+8,1,Rainy,437,29,0,City Center,Severe
+14,1,Rainy,125,68,0,Suburb,Low
+5,4,Rainy,165,65,0,Suburb,Medium
+9,6,Clear,314,25,1,Suburb,Severe
+10,1,Rainy,272,27,0,Highway,High
+14,5,Foggy,125,27,1,Highway,Medium
+22,0,Snowy,67,31,0,Suburb,Medium
+16,4,Snowy,140,67,0,Suburb,Medium
+8,4,Snowy,416,13,0,Highway,Severe
+23,4,Clear,50,60,0,Highway,Low
+1,4,Foggy,49,60,0,Highway,Low
+13,5,Snowy,39,39,1,Suburb,Low
+20,6,Clear,162,73,1,City Center,Medium
+21,1,Snowy,181,69,0,Highway,Medium
+15,6,Snowy,169,34,1,City Center,Medium
+11,4,Snowy,115,55,0,City Center,Medium
+21,6,Snowy,80,75,1,City Center,Low
+0,2,Rainy,73,53,0,Suburb,Low
+14,0,Clear,37,44,0,Highway,Low
+13,6,Clear,140,61,1,City Center,Medium
+22,0,Snowy,114,72,0,Suburb,Low
+4,6,Clear,30,71,1,Highway,Low
+7,2,Foggy,186,40,0,City Center,Medium
+4,2,Clear,84,84,0,Suburb,Low
+0,2,Snowy,163,34,0,Suburb,Medium
+3,3,Rainy,173,62,0,City Center,Medium
+4,4,Snowy,121,67,0,Suburb,Low
+2,4,Clear,142,50,0,City Center,Medium
+16,2,Foggy,31,60,0,Suburb,Low
+3,1,Clear,33,86,0,Highway,Low
+16,1,Clear,111,45,0,City Center,Medium
+11,3,Foggy,48,28,0,City Center,Low
+13,4,Clear,96,81,0,City Center,Low
+21,4,Foggy,169,44,0,Highway,Medium
+5,3,Snowy,76,49,0,City Center,Low
+11,5,Rainy,181,82,1,Suburb,Medium
+20,1,Clear,183,65,0,Suburb,Medium
+14,1,Snowy,183,37,0,Suburb,Medium
+5,6,Clear,85,42,1,Highway,Low
+11,3,Foggy,166,73,0,Suburb,Medium
+2,5,Rainy,119,59,1,Highway,Low
+9,0,Foggy,414,12,0,City Center,Severe
+9,2,Clear,346,17,0,Highway,Severe
+21,3,Clear,85,79,0,City Center,Low
+2,6,Clear,176,89,1,Highway,Low
+17,6,Snowy,354,13,1,City Center,Severe
+13,6,Snowy,181,26,1,City Center,High
+11,3,Clear,194,50,0,City Center,Medium
+8,0,Snowy,486,16,0,Highway,Severe
+1,1,Foggy,75,64,0,City Center,Low
+19,6,Clear,289,39,1,City Center,High
+21,6,Snowy,135,71,1,Suburb,Low
+12,3,Clear,147,45,0,City Center,Medium
+2,1,Clear,137,88,0,Suburb,Low
+0,4,Snowy,126,59,0,Suburb,Medium
+16,4,Snowy,59,55,0,Highway,Low
+22,1,Snowy,85,69,0,Suburb,Low
+3,1,Snowy,129,26,0,Highway,Medium
+3,3,Snowy,176,31,0,City Center,High
+17,5,Rainy,235,28,1,Highway,High
+23,1,Snowy,200,36,0,City Center,High
+23,3,Clear,70,54,0,City Center,Low
+23,4,Clear,103,73,0,Suburb,Low
+21,2,Snowy,151,29,0,City Center,High
+2,4,Foggy,147,33,0,Highway,Medium
+1,6,Rainy,90,49,1,Highway,Low
+2,2,Snowy,120,60,0,City Center,Low
+23,3,Clear,104,86,0,City Center,Low
+1,1,Foggy,78,65,0,Highway,Low
+0,0,Snowy,42,70,0,Suburb,Low
+2,6,Snowy,190,61,1,Suburb,Medium
+0,1,Foggy,113,40,0,Suburb,Medium
+0,5,Rainy,101,47,1,City Center,Medium
+22,5,Clear,179,83,1,Suburb,Medium
+20,3,Snowy,113,39,0,City Center,Medium
+6,2,Clear,184,70,0,City Center,Medium
+20,6,Clear,66,73,1,City Center,Low
+0,3,Clear,124,69,0,Highway,Low
+12,5,Rainy,62,65,1,Suburb,Low
+22,2,Rainy,171,47,0,Highway,Medium
+20,6,Clear,74,87,1,City Center,Low
+7,3,Clear,171,46,0,Highway,Medium
+17,3,Snowy,389,5,0,Highway,Severe
+18,4,Rainy,311,38,0,Suburb,High
+3,4,Clear,107,46,0,City Center,Medium
+14,0,Foggy,191,32,0,Suburb,High
+17,1,Foggy,370,5,0,City Center,Severe
+23,3,Rainy,61,59,0,Suburb,Low
+20,3,Foggy,165,54,0,Suburb,Medium
+3,0,Rainy,95,68,0,City Center,Low
+6,6,Snowy,55,67,1,City Center,Low
+7,6,Clear,31,69,1,Suburb,Low
+15,5,Foggy,88,44,1,Highway,Low
+18,2,Snowy,285,8,0,City Center,Severe
+5,1,Snowy,65,45,0,City Center,Low
+6,5,Clear,95,78,1,City Center,Low
+13,6,Snowy,103,30,1,Suburb,Medium
+11,4,Clear,41,78,0,City Center,Low
+7,4,Snowy,185,61,0,City Center,Medium
+0,2,Rainy,115,87,0,City Center,Low
+3,4,Foggy,92,63,0,Suburb,Low
+14,1,Snowy,191,28,0,Highway,High
+10,3,Foggy,449,19,0,Suburb,Severe
+22,1,Snowy,79,56,0,City Center,Low
+20,1,Snowy,173,72,0,Suburb,Medium
+22,5,Foggy,43,42,1,Highway,Low
+16,5,Foggy,112,53,1,Highway,Medium
+9,3,Rainy,397,17,0,City Center,Severe
+11,4,Snowy,70,58,0,Highway,Low
+3,3,Rainy,98,64,0,Suburb,Low
+12,4,Snowy,173,68,0,Highway,Medium
+3,5,Clear,132,41,1,Suburb,Medium
+19,2,Foggy,459,6,0,Suburb,Severe
+9,4,Foggy,209,16,0,Highway,Severe
+4,0,Foggy,64,52,0,Highway,Low
+21,4,Foggy,39,57,0,Suburb,Low
+4,1,Rainy,138,56,0,Highway,Medium
+22,4,Rainy,199,90,0,Highway,Medium
+14,4,Clear,71,56,0,City Center,Low
+2,0,Foggy,193,55,0,Suburb,Medium
+6,5,Foggy,47,65,1,Highway,Low
+21,3,Rainy,90,90,0,Highway,Low
+18,4,Clear,376,19,0,Highway,Severe
+3,6,Foggy,76,61,1,City Center,Low
+11,4,Rainy,160,79,0,City Center,Medium
+0,3,Snowy,50,59,0,Suburb,Low
+19,3,Snowy,352,18,0,City Center,Severe
+5,1,Snowy,85,75,0,City Center,Low
+19,6,Rainy,243,26,1,Suburb,High
+3,1,Snowy,66,42,0,Suburb,Low
+11,6,Rainy,126,45,1,Highway,Medium
+16,0,Rainy,53,70,0,Suburb,Low
+7,0,Rainy,56,48,0,Highway,Low
+8,5,Clear,304,12,1,City Center,Severe
+15,3,Foggy,157,44,0,Suburb,Medium
+14,5,Rainy,170,47,1,Highway,Medium
+3,2,Snowy,62,59,0,Suburb,Low
+13,3,Foggy,111,65,0,City Center,Low
+8,6,Clear,370,18,1,Highway,Severe
+4,6,Clear,40,68,1,City Center,Low
+6,5,Rainy,176,88,1,Highway,Low

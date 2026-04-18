@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Result</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="page-container align-center">
+        <header class="hero result-hero">
+            <h1>Model <span>Prediction</span></h1>
+        </header>
+
+        <main class="content-wrapper result-wrapper">
+            <div class="form-card result-card congestion-{{ prediction | lower }}">
+                <div class="result-header">
+                    <h2>Congestion Level</h2>
+                </div>
+                
+                <div class="result-value">
+                    <span class="status-badge">{{ prediction }}</span>
+                </div>
+                
+                <div class="insights">
+                    <h3>ML Model Confidence: <strong>{{ max_prob | round(1) }}%</strong></h3>
+                    <p style="color:var(--text-muted); margin-bottom: 1rem;">Interpretation: {{ certainty }}</p>
+                    
+                    <div class="all-probs">
+                        <h4>Class Probabilities Breakdown:</h4>
+                        <ul style="margin-top: 0.5rem; font-size: 0.9em;">
+                        {% for cls, p in prob_dict.items() %}
+                            <li>{{ cls }}: {{ (p * 100) | round(1) }}%</li>
+                        {% endfor %}
+                        </ul>
+                    </div>
+                </div>
+                
+                <a href="/predict_ui" class="submit-btn back-btn" style="text-decoration:none; display:block; text-align:center;">Run Another Test</a>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Predict Content - Traffic Model</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="page-container">
+        <header class="hero">
+            <h1>Traffic Congestion <span>Predictor</span></h1>
+            <p>Using the newly trained Random Forest model to analyze inputs dynamically.</p>
+        </header>
+
+        <main class="content-wrapper">
+            <div class="form-card">
+                <h2>Input Real-time Data</h2>
+                <form id="predictionForm" action="/predict" method="POST">
+                    
+                    <div class="dashboard-grid" style="gap: 1.5rem; display: grid;">
+                    {% for feature in features %}
+                        <div class="input-group">
+                            <label for="{{ feature }}">{{ feature | replace('_', ' ') | title }}</label>
+                            
+                            {% if feature in cat_cols %}
+                                <select id="{{ feature }}" name="{{ feature }}" required>
+                                    <option value="" disabled selected>Select {{ feature }}</option>
+                                    {% for option in cat_classes[feature] %}
+                                        <option value="{{ option }}">{{ option }}</option>
+                                    {% endfor %}
+                                </select>
+                            {% else %}
+                                <input type="number" step="any" id="{{ feature }}" name="{{ feature }}" required placeholder="Enter {{ feature }}">
+                            {% endif %}
+                            
+                        </div>
+                    {% endfor %}
+                    </div>
+
+                    <button type="submit" class="submit-btn" id="submitBtn" style="margin-top: 2.5rem;">
+                        <span class="btn-text">Generate Prediction</span>
+                        <div class="loader" id="loader"></div>
+                    </button>
+                    <a href="/" class="back-btn submit-btn" style="text-align:center; padding:0.5rem; margin-top:1rem; text-decoration:none; display:block;">Restart / Upload Data</a>
+                </form>
+            </div>
+        </main>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

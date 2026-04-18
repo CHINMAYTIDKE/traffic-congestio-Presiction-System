@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Dataset - Traffic Prediction</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        .upload-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 3rem;
+            border: 2px dashed var(--accent-primary);
+            border-radius: 16px;
+            background-color: rgba(15, 23, 42, 0.4);
+            margin: 2rem 0;
+            transition: all 0.3s ease;
+        }
+        .upload-container:hover {
+            background-color: rgba(15, 23, 42, 0.7);
+            box-shadow: var(--shadow-glow);
+        }
+        .file-input { margin: 1.5rem 0; }
+        .skip-link { text-align: center; margin-top: 1rem; display: block; color: var(--text-muted); text-decoration: underline;}
+    </style>
+</head>
+<body>
+    <div class="page-container align-center">
+        <header class="hero">
+            <h1>Traffic Congestion <span>ML Platform</span></h1>
+            <p>Upload your traffic dataset to visualize insights, train an ML model, and run predictions in real-time.</p>
+        </header>
+
+        <main class="content-wrapper">
+            <div class="form-card">
+                <h2>Step 1: Upload Dataset</h2>
+                
+                <form action="/" method="POST" enctype="multipart/form-data">
+                    <div class="upload-container">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="17 8 12 3 7 8"></polyline>
+                            <line x1="12" y1="3" x2="12" y2="15"></line>
+                        </svg>
+                        <input type="file" name="dataset" class="file-input" accept=".csv" required>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn" id="uploadBtn">
+                        <span class="btn-text">Analyze Dataset</span>
+                    </button>
+                    <!-- If they already trained and just want to predict -->
+                    <a href="/predict_ui" class="skip-link">Skip to Prediction (If model is already trained)</a>
+                </form>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

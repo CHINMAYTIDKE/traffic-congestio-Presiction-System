@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dataset Dashboard - {{ filename }}</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Store backend data in invisible div for JS to parse -->
+    <div id="statsData" style="display:none;">{{ stats | tojson }}</div>
+
+    <div class="dashboard-container">
+        <header class="dash-header">
+            <div>
+                <h1>Dataset <span>Dashboard</span></h1>
+                <p>Analyzing: <strong>{{ filename }}</strong></p>
+            </div>
+            
+            <button class="submit-btn train-launch-btn" id="trainBtn" data-filename="{{ filename }}">
+                <span class="btn-text">Train Model (Random Forest)</span>
+                <div class="loader" id="trainLoader"></div>
+            </button>
+        </header>
+        
+        <!-- Metrics Section (hidden initially, shown after training) -->
+        <div id="metricsSection" class="dashboard-grid metrics-grid" style="display:none;">
+            <div class="stat-card accent-card">
+                <h3>Model Accuracy</h3>
+                <div class="stat-val" id="valAcc">-</div>
+            </div>
+            <div class="stat-card">
+                <h3>Precision</h3>
+                <div class="stat-val" id="valPrec">-</div>
+            </div>
+            <div class="stat-card">
+                <h3>Recall</h3>
+                <div class="stat-val" id="valRec">-</div>
+            </div>
+            <div class="stat-card">
+                <h3>F1 Score</h3>
+                <div class="stat-val" id="valF1">-</div>
+            </div>
+            <a href="/predict_ui" class="submit-btn dash-predict-btn" style="flex: 1 1 100%;">Proceed to Prediction System →</a>
+            
+            <div id="modelInterpretations" class="interpretations-container" style="flex: 1 1 100%; margin-top: 2rem; width: 100%;">
+                <h2 style="margin-bottom: 1rem; border-bottom: 1px solid var(--card-border); padding-bottom: 0.5rem;">Insights & Confusion Matrix</h2>
+                <div class="dashboard-grid chart-grid">
+                    <div class="chart-card">
+                        <h3>Feature Importance</h3>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem;">Which inputs influenced the Random Forest the most</p>
+                        <div class="canvas-container">
+                            <canvas id="featureImportanceChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="chart-card">
+                        <h3>Confusion Matrix</h3>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem;">Actual labels (Rows) vs Predicted (Columns)</p>
+                        <div class="table-container" id="confusionMatrixContainer">
+                            <!-- populated by JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="trainingProgress" class="training-overlay" style="display:none;">
+            <h2>Training the ML Model...</h2>
+            <p>Splitting data, encoding categorical features, running Random Forest.</p>
+            <div class="progress-bar-container"><div class="progress-bar"></div></div>
+        </div>
+
+        <!-- Data Stats -->
+        <div class="dashboard-grid">
+            <div class="stat-card">
+                <h3>Total Rows</h3>
+                <div class="stat-val">{{ stats.num_rows }}</div>
+            </div>
+            <div class="stat-card">
+                <h3>Total Columns</h3>
+                <div class="stat-val">{{ stats.num_cols }}</div>
+            </div>
+            <div class="stat-card">
+                <h3>Numerical Features</h3>
+                <div class="stat-val">{{ stats.numeric_features | length }}</div>
+            </div>
+            <div class="stat-card">
+                <h3>Categorical Features</h3>
+                <div class="stat-val">{{ stats.categorical_features | length }}</div>
+            </div>
+        </div>
+
+        <!-- Charts View -->
+        <div class="dashboard-grid chart-grid">
+            <div class="chart-card">
+                <h2>Feature Distributions</h2>
+                <select id="distSelector" class="chart-dropdown">
+                    <!-- populated by JS -->
+                </select>
+                <div class="canvas-container">
+                    <canvas id="distChart"></canvas>
+                </div>
+            </div>
+            
+            <div class="chart-card">
+                <h2>Dataset Preview (First 5 Rows)</h2>
+                <div class="table-container">
+                    <table class="preview-table">
+                        <thead>
+                            <tr>
+                                {% for col in stats.columns %}
+                                    <th>{{ col }}</th>
+                                {% endfor %}
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for row in stats.head[:5] %}
+                                <tr>
+                                    {% for col in stats.columns %}
+                                        <td>{{ row[col] }}</td>
+                                    {% endfor %}
+                                </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
